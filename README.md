@@ -50,6 +50,5 @@ The finite cases use `decide +kernel`, so Lean's kernel checks them directly. `N
 ## Notes
 
 - Built with AI help, including the Lean code.
-- The last paragraph of `proof.pdf` was written before the Lean check and still calls it the next step. This repo is that check.
 - This is a proof, with no claim to be the first. The OEIS page lists the statement as a conjecture, and a comment there says this case was "answered affirmatively" without giving a source (read on 26 December 2026).
 - The proof has not had independent peer review.
