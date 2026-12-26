@@ -1,0 +1,41 @@
+✔ [1411/1420] Built A381054.Defs (1.4s)
+✔ [1412/1420] Built A381054.NativeCheck (1.7s)
+✔ [1413/1420] Built A381054.PartA (4.6s)
+✔ [1414/1420] Built A381054.ClosestFactor (6.3s)
+✔ [1415/1420] Built A381054.Finite (21s)
+✔ [1416/1420] Built A381054.PartB (17s)
+✔ [1417/1420] Built A381054.Main (1.4s)
+ℹ [1418/1420] Built A381054.Axioms (5.2s)
+info: A381054/Axioms.lean:5:0: A381054_conjecture : ∀ (n : ℕ), 9 ≤ n → (↑(A n) = (⌊√↑n⌋ - 1) ^ 2 ↔ Nat.Prime n)
+info: A381054/Axioms.lean:6:0: 'A381054.table_ok' depends on axioms: [propext]
+info: A381054/Axioms.lean:7:0: 'A381054.count_composites' does not depend on any axioms
+info: A381054/Axioms.lean:8:0: 'A381054.partC' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: A381054/Axioms.lean:9:0: 'A381054.closest_d' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: A381054/Axioms.lean:10:0: 'A381054.closest_e' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: A381054/Axioms.lean:11:0: 'A381054.closest_C' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: A381054/Axioms.lean:12:0: 'A381054.partA_isLeast' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: A381054/Axioms.lean:13:0: 'A381054.case1a' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: A381054/Axioms.lean:14:0: 'A381054.case1b' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: A381054/Axioms.lean:15:0: 'A381054.case1' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: A381054/Axioms.lean:16:0: 'A381054.case2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: A381054/Axioms.lean:17:0: 'A381054.partB' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: A381054/Axioms.lean:18:0: 'A381054.A_isLeast' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: A381054/Axioms.lean:19:0: 'A381054.A_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: A381054/Axioms.lean:20:0: 'A381054.A_composite' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: A381054/Axioms.lean:21:0: 'A381054.A381054_conjecture' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: A381054/Axioms.lean:22:0: 'A381054.finite_native' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: A381054/Axioms.lean:23:0: 'A381054.finite_native_C' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+✔ [1419/1420] Built A381054 (1.3s)
+Build completed successfully (1420 jobs).
+
+real	0m34.564s
+user	1m19.765s
+sys	0m3.754s
